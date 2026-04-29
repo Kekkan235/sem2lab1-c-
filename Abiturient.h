@@ -3,8 +3,9 @@
 
 #include <string>
 
+using namespace std;
 struct Abiturient {
-    std::string name;
+    string name;
     int examScore;
     double averageGrade;
     bool hasMedal;

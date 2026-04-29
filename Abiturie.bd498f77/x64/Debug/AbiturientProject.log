@@ -1,6 +1,6 @@
 ﻿  Abiturient.cpp
   main.cpp
-C:\Users\User\Desktop\Учёба\Языки программирования\2 семестр\1 лаба\AbiturientProject\main.cpp(22,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
-C:\Users\User\Desktop\Учёба\Языки программирования\2 семестр\1 лаба\AbiturientProject\main.cpp(33,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\User\Desktop\Учёба\Языки программирования\2 семестр\1 лаба\AbiturientProject\main.cpp(23,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\User\Desktop\Учёба\Языки программирования\2 семестр\1 лаба\AbiturientProject\main.cpp(34,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
   Создание кода...
   AbiturientProject.vcxproj -> C:\Users\User\Desktop\Учёба\Языки программирования\2 семестр\1 лаба\AbiturientProject\x64\Debug\AbiturientProject.exe

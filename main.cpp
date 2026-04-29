@@ -4,10 +4,11 @@
 #include <algorithm>
 #include "Abiturient.h"
 
-void readFromFile(const std::string& filename, std::vector<Abiturient>& abiturients) {
-    std::ifstream file(filename);
+using namespace std;
+void readFromFile(const string& filename, vector<Abiturient>& abiturients) {
+    ifstream file(filename);
     if (!file.is_open()) {
-        std::cerr << "Error opening file!" << std::endl;
+        cerr << "Error opening file!" << endl;
         return;
     }
 
@@ -18,48 +19,48 @@ void readFromFile(const std::string& filename, std::vector<Abiturient>& abiturie
     file.close();
 }
 
-void bubbleSortByScore(std::vector<Abiturient>& arr) {
+void bubbleSortByScore(vector<Abiturient>& arr) {
     int n = arr.size();
     for (int i = 0; i < n - 1; i++) {
         for (int j = 0; j < n - i - 1; j++) {
             if (arr[j].examScore < arr[j + 1].examScore) {
-                std::swap(arr[j], arr[j + 1]);
+                swap(arr[j], arr[j + 1]);
             }
         }
     }
 }
 
-void bubbleSortByName(std::vector<Abiturient>& arr) {
+void bubbleSortByName(vector<Abiturient>& arr) {
     int n = arr.size();
     for (int i = 0; i < n - 1; i++) {
         for (int j = 0; j < n - i - 1; j++) {
             if (arr[j].name > arr[j + 1].name) {
-                std::swap(arr[j], arr[j + 1]);
+                swap(arr[j], arr[j + 1]);
             }
         }
     }
 }
 
 int main() {
-    std::vector<Abiturient> abiturients;
+    vector<Abiturient> abiturients;
 
     readFromFile("data.txt", abiturients);
 
-    std::cout << "Original data:" << std::endl;
+    cout << "Original data:" << endl;
     for (const auto& a : abiturients) {
         a.print();
     }
 
     // Сортировка по examScore (убывание)
     bubbleSortByScore(abiturients);
-    std::cout << "\nSorted by Exam Score (descending):" << std::endl;
+    cout << "\nSorted by Exam Score (descending):" << endl;
     for (const auto& a : abiturients) {
         a.print();
     }
 
     // Сортировка по name (возрастание)
     bubbleSortByName(abiturients);
-    std::cout << "\nSorted by Name (ascending):" << std::endl;
+    cout << "\nSorted by Name (ascending):" << endl;
     for (const auto& a : abiturients) {
         a.print();
     }
